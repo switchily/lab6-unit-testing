@@ -3,7 +3,7 @@ class Stack:
         self._items = []
 
     def is_empty(self):
-        return len(self._items) == 0
+        return self.size() == 0
 
     def size(self):
         return len(self._items)
