@@ -1,12 +1,14 @@
 # Lab 6: Unit Testing with pytest
+Group 6 project
 
 ## What this project is
 
-This project is Lab 6 for practicing unit testing with pytest and test-driven development (TDD). It contains a simple Stack class and tests for its behavior.
+This project is Lab 6 for practicing unit testing with pytest and test-driven development (TDD). It contains a BankAccount class, a Stack class, and tests for their behavior.
 
 ## Files
 
 - `stack.py`: Implements the Stack class, including `push`, `pop`, `peek`, `size`, and `is_empty`.
+- `bank_account.py`: Implements the BankAccount class.
 - `tests/test_stack.py`: Contains pytest tests for the Stack class.
 - `tests/__init__.py`: Marks the plural `tests` folder as a Python package so it is distinct from the separate `test` folder.
 - `tests/requirements.txt`: A duplicate pytest dependency file; use the root requirements file to install dependencies.
