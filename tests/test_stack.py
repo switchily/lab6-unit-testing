@@ -39,3 +39,10 @@ def test_peek_returns_top_item_without_removing():
 
     assert stack.peek() == 2
     assert stack.pop() == 2
+
+
+def test_peek_on_empty_stack_raises_index_error():
+    stack = Stack()
+
+    with pytest.raises(IndexError):
+        stack.peek()
