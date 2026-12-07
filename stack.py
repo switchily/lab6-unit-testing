@@ -5,6 +5,9 @@ class Stack:
     def is_empty(self):
         return len(self._items) == 0
 
+    def size(self):
+        return len(self._items)
+
     def push(self, item):
         self._items.append(item)
 
