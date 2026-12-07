@@ -12,4 +12,5 @@ class Stack:
         return self._items.pop()
 
     def peek(self):
+        """Return the top item without removing it."""
         return self._items[-1]
