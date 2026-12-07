@@ -30,3 +30,12 @@ def test_pop_on_empty_stack_raises_index_error():
 
     with pytest.raises(IndexError):
         stack.pop()
+
+
+def test_peek_returns_top_item_without_removing():
+    stack = Stack()
+    stack.push(1)
+    stack.push(2)
+
+    assert stack.peek() == 2
+    assert stack.pop() == 2
