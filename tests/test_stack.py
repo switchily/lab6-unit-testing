@@ -1,0 +1,32 @@
+import pytest
+
+from stack import Stack
+
+
+def test_new_stack_is_empty():
+    stack = Stack()
+
+    assert stack.is_empty()
+
+
+def test_push_makes_stack_non_empty():
+    stack = Stack()
+
+    stack.push(1)
+
+    assert not stack.is_empty()
+
+
+def test_pop_returns_last_pushed_item():
+    stack = Stack()
+    stack.push(1)
+    stack.push(2)
+
+    assert stack.pop() == 2
+
+
+def test_pop_on_empty_stack_raises_index_error():
+    stack = Stack()
+
+    with pytest.raises(IndexError):
+        stack.pop()
