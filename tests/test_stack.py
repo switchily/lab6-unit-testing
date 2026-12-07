@@ -46,3 +46,14 @@ def test_peek_on_empty_stack_raises_index_error():
 
     with pytest.raises(IndexError):
         stack.peek()
+
+
+def test_size_returns_number_of_items():
+    stack = Stack()
+
+    assert stack.size() == 0
+
+    stack.push("a")
+    stack.push("b")
+
+    assert stack.size() == 2
