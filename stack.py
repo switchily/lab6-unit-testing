@@ -10,3 +10,6 @@ class Stack:
 
     def pop(self):
         return self._items.pop()
+
+    def peek(self):
+        return self._items[-1]
