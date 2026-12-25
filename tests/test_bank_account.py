@@ -29,3 +29,10 @@ def test_withdrawing_more_than_balance_raises_value_error():
 
     with pytest.raises(ValueError, match="Insufficient funds"):
         account.withdraw(150)
+
+
+@pytest.mark.parametrize("amount", [1,5,10,20,50,100,200,500,1000,5000])
+def test_deposit_parametrized(amount):
+    account=BankAccount(100)
+    account.deposit(amount)
+    assert account.balance() == 100 + amount
